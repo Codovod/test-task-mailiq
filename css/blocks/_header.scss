@@ -1,0 +1,68 @@
+@use "../helpers" as *;
+
+.header {
+    padding-block-start: rem(12);
+    background-color: var(--color-light);
+}
+
+.home-link {
+    cursor: pointer;
+    & img {
+        width: rem(64);
+        height: auto;
+    }
+}
+
+.main-menu {
+    &__list {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 0;
+    }
+
+    &__link {
+        color: var(--color-dark);
+
+        &:hover {
+            @include hover() {
+                color: var(--color-accent);
+                cursor: pointer;
+            }
+        }
+    }
+}
+
+.socials {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: rem(12);
+
+    &__link {
+        padding: rem(2);
+        border-radius: 50%;
+        border-style: solid;
+        border-width: rem(2);
+        border-color: transparent;
+
+        &:hover {
+            @include hover() {
+                border-color: var(--color-accent-light);
+            }
+        }
+
+        &--bg-whatsapp {
+            background-color: var(--color-brand-whatsapp);
+        }
+
+        &--bg-telegram {
+            background-color: var(--color-brand-telegram);
+        }
+    }
+
+    &__image {
+        width: rem(30);
+        height: auto;
+    }
+}

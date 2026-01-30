@@ -1,0 +1,79 @@
+@use "../helpers" as *;
+
+.tariffs {
+    margin-block: rem(100);
+    padding-block: rem(100);
+    background-image: url("../../images/bg_tariff.jpg");
+    background-position: center;
+    -webkit-background-size: cover;
+    background-size: cover;
+}
+
+.tariff {
+    background-color: var(--color-light);
+
+    &__title {
+        background-color: var(--color-blue);
+        color: var(--color-light);
+        font-family: var(--font-family-accent);
+        text-align: center;
+        font-size: rem(36);
+    }
+
+    &__options {
+        & ul li img {
+            display: inline-block;
+        }
+
+        & ul li::marker {
+            color: var(--color-accent);
+        }
+    }
+
+    &__price {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        color: var(--color-blue);
+        font-size: rem(36);
+
+        & span {
+            display: block;
+        }
+
+        &--old {
+            font-size: rem(28);
+            text-decoration: line-through;
+        }
+
+    }
+    
+    &__currencies {
+        margin-block: rem(16);
+        text-align: center;
+        font-size: rem(18);
+        font-weight: 600;
+        color: var(--color-light);
+        
+        & span {
+            display: inline-block;
+            padding: rem(6);
+            background-color: var(--color-accent);
+            line-height: .9;
+            margin-right: rem(8);
+
+            &:last-child {
+                margin-right: 0;
+            }
+
+            &:hover {
+                cursor: pointer;
+            }
+        }
+
+        & &--selected {
+            background-color: var(--color-orange);
+        }
+    }
+}

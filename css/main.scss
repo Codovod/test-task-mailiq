@@ -1,0 +1,11 @@
+@use 'normalize';
+@use 'fonts';
+@use 'variables';
+@use 'utiles';
+@use 'globals';
+
+@use "blocks/header";
+@use "blocks/about";
+@use "blocks/for-what";
+@use "blocks/materials";
+@use "blocks/tariffs";

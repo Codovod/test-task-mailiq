@@ -1,0 +1,109 @@
+@use "functions" as *;
+
+$phone-small: 320.98;
+$phone: 480.98;
+
+$table-small: 570.98;
+$table: 760.98;
+
+$laptop-small: 990.98;
+$laptop: 1200.98;
+
+$desktop-small: 1400.98;
+$desktop: 1550.98;
+
+@mixin phone-small-above {
+  @media (width > rem($phone-small)) {
+    @content;
+  }
+}
+
+@mixin phone-small {
+  @media (width <= rem($phone-small)) {
+    @content;
+  }
+}
+
+@mixin phone-above {
+  @media (width > rem($phone)) {
+    @content;
+  }
+}
+
+@mixin phone {
+  @media (width <= rem($phone)) {
+    @content;
+  }
+}
+
+@mixin tablet-small-above {
+  @media (width > rem($table-small)) {
+    @content;
+  }
+}
+
+@mixin tablet-small {
+  @media (width <= rem($table-small)) {
+    @content;
+  }
+}
+
+@mixin tablet-above {
+  @media (width > rem($table)) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media (width <= rem($table)) {
+    @content;
+  }
+}
+
+@mixin laptop-small-above {
+  @media (width > rem($laptop-small)) {
+    @content;
+  }
+}
+
+@mixin laptop-small {
+  @media (width <= rem($laptop-small)) {
+    @content;
+  }
+}
+
+@mixin laptop-above {
+  @media (width > rem($laptop)) {
+    @content;
+  }
+}
+
+@mixin laptop {
+  @media (width <= rem($laptop)) {
+    @content;
+  }
+}
+
+@mixin desktop-small-above {
+  @media (width > rem($desktop-small)) {
+    @content;
+  }
+}
+
+@mixin desktop-small {
+  @media (width <= rem($desktop-small)) {
+    @content;
+  }
+}
+
+@mixin desktop-above {
+  @media (width > rem($desktop)) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (width <= rem($desktop)) {
+    @content;
+  }
+}

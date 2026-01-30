@@ -1,0 +1,43 @@
+@use "../helpers" as *;
+
+.for-what {
+    margin-top: rem(150);
+    margin-bottom: rem(100);
+
+    &__description {
+        border-style: solid;
+        border-width: rem(4);
+        border-color: var(--color-accent-light);
+        padding-block: rem(80);
+        padding-left: rem(80);
+        border-right: none;
+        background-image: url('../../images/bg.jpg');
+        background-position: center;
+        -webkit-background-size: cover;
+        background-size: cover;
+
+        & > h2 {
+            line-height: 1;
+        }
+
+
+        & > p {
+            font-size: rem(22);
+
+            & > span {
+                color: var(--color-blue);
+            }
+        }
+    }
+
+    &__image {
+        height: rem(640);
+        border-style: solid;
+        border-width: rem(4);
+        border-color: var(--color-accent-light);
+        background-image: url("../../images/img-2x-scale-2_00x.jpg");
+        -webkit-background-size: cover;
+        background-size: cover;
+        background-position: center;
+    }
+}

@@ -1,0 +1,19 @@
+@use 'helpers' as *;
+
+:root {
+    --color-light: #FFFFFF;
+    --color-dark: #141414;
+    --color-accent: #D68C67;
+    --color-accent-light: #FED7B6;
+    --color-blue: #4F7290;
+    --color-gray: #7A7A7A;
+    --color-orange: #FE8B32;
+
+    --color-brand-whatsapp: #60D669;
+    --color-brand-telegram: #2AABEE;
+
+    --font-family-base: "PT Sans", sans-serif;
+    --font-family-accent: BERNIER, sans-serif;
+
+    --transition-duration: 0.2s;
+}

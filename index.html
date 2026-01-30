@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Title</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/main.css">
+    <script src="/scripts/main.js" type="module" defer></script>
+</head>
+<body>
+    <header class="fixed-top header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-2">
+                    <a class="home-link" href="/">
+                        <img src="images/logo.png" aria-label="Home" title="Home" width="64" height="64" alt="">
+                    </a>
+                </div>
+                <nav class="col-lg-8 main-menu ">
+                    <ul class="main-menu__list">
+                        <li class="main-menu__item">
+                            <a class="main-menu__link" href="#about"> О чём курс </a>
+                        </li>
+                        <li class="main-menu__item">
+                            <a class="main-menu__link" href="#tariffs"> Записаться на курс </a>
+                        </li>
+                        <li class="main-menu__item">
+                            <a class="main-menu__link" href="#contacts"> Контакты </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="col-lg-2 socials">
+                    <a class="socials__link socials__link--bg-telegram" href="#">
+                        <img class="socials__image" src="/icons/logos_telegram.svg" alt="Telelgram" aria-label="Telegram" title="Telegram" width="42" height="42">
+                    </a>
+                    <a class="socials__link socials__link--bg-whatsapp" href="#">
+                        <img class="socials__image" src="/icons/logos_whatsapp-icon.svg" alt="Whatsapp" aria-label="Whatsapp" title="Whatsapp" width="42" height="42">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section id="about" class="about">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-12 col-lg-6">
+                    <h1 class="mb-3">
+                        Петербург
+                        <span class="h1__small"> сквозь года</span>
+                        <span class="h1__sub"> с Владимиром Заруцким </span>
+                    </h1>
+                    <ul class="about__list">
+                        <li>
+                            <span class="about__list--item">
+                                Нарисуйте <span class="about__list--accent">12 пейзажей:</span> от ретро Петербурга до сегодняшних дней
+                            </span>
+                        </li>
+                        <li>
+                            <span class="about__list--item">
+                                Изучите <span class="about__list--accent">способы передачи особенностей архитектуры</span> с помощью акварели
+                            </span>
+                        </li>
+                        <li>
+                            <span class="about__list--item">
+                            Научитесь передавать <span class="about__list--accent">художественные образы и замыслы</span>
+                            </span>
+                        </li>
+                    </ul>
+
+                    <a class="btn button--big button--call-to-action" href="#tariffs">Узнать подробности</a>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <img src="/images/img-2x-scale-2_00x.png" alt="Background" title="Background" aria-label="Background" width="1454">
+                </div>
+            </div>
+
+            <div class="advantages">
+                <div class="col-6 col-md-3 advantage">
+                    <p class="advantage__description">
+                        Материал:
+                        <span>акварель</span>
+                    </p>
+                </div>
+                <div class="col-6 col-md-3 advantage">
+                    <p class="advantage__description">
+                        Количество картин:
+                        <span>12</span>
+                    </p>
+                </div>
+                <div class="col-6 col-md-3 advantage">
+                    <p class="advantage__description">
+                        Продолжительность курса:
+                        <span>20 часов</span>
+                    </p>
+                </div>
+                <div class="col-6 col-md-3 advantage">
+                    <p class="advantage__description">
+                        Доступ:
+                        <span>бессрочный</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="for-what" class="for-what">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 col-12 for-what__description">
+                    <h2>Для кого будет полезен курс</h2>
+                    <p>На моем курсе «Петербург сквозь года с Владимиром Заруцким» вы научитесь рисовать акварелью городские пейзажи. Этот курс для тех, кто хочет <span>научиться или усовершенствовать свои навыки в акварели</span>. Уверен, вам понравится!</p>
+                </div>
+                <div class="col-lg-5 col-12 for-what__image">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="materials" class="materials">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-4">
+                    <h2>Материалы на курс</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-12 material">
+                    <img class="material__image" src="images/1.png" alt="" loading="lazy">
+                    <p class="material__title">Краски</p>
+                    <button class="material__button" type="button">список красок</button>
+                    <div class="material__dropdown is-hide">
+                        <div class="material__dropdown--body">
+                            <ul>
+                                <li>Кобальт лазурно-голубой</li>
+                                <li>Горизонт синий</li>
+                                <li>Кобальт бирюзовый</li>
+                                <li>Церулеум</li>
+                                <li>Сиена натуральная</li>
+                                <li>Охра красная</li>
+                            </ul>
+                            <ul>
+                                <li>Сиена жженая</li>
+                                <li>Пиррол оранжевый</li>
+                                <li>Кадмий красный светлый</li>
+                                <li>Опера</li>
+                                <li>Кобальт</li>
+                                <li>Марганцевый фиолетовый</li>
+                                <li>Индиго</li>
+                                <li>Ультрамарин</li>
+                                <li>Кобальт</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-12 material">
+                    <img class="material__image" src="images/2.png" alt="" loading="lazy">
+                    <p class="material__title">Кисти</p>
+                </div>
+                <div class="col-lg-3 col-12 material">
+                    <img class="material__image" src="images/3.png" alt="" loading="lazy">
+                    <p class="material__title">Бумага</p>
+                    <p class="material__description">300гр/м, хлопок Saunders Waterford, Палаццо</p>
+                </div>
+                <div class="col-lg-3 col-12 material">
+                    <img class="material__image" src="images/4.png" alt="" loading="lazy">
+                    <p class="material__title">Карандаш 2В, 3В</p>
+                </div>
+            </div>
+            <hr/>
+            <div class="col-12">
+                <p class="material__description">Всё это рекомендации, не обязательно использовать то же самое!</p>
+            </div>
+        </div>
+    </section>
+    <section id="tariffs" class="tariffs">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-4">
+                    <h2>Тарифы</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 col-md-8 offset-md-2 col-lg-4 offset-lg-0 d-flex flex-column mb-4">
+                    <div class="d-flex flex-column tariff">
+                        <div class="tariff__title">«Рисую сам»</div>
+                        <img src="/images/tariff.png" alt="" class="tariff__preview">
+                        <div class="tariff__options">
+                            <ul>
+                                <li>12 пейзажей: от ретро Петербурга до сегодняшних дней</li>
+                                <li>17 уроков: теория + практика + развивающие упражнения</li>
+                                <li class="is-crossed-out">Личная часовая онлайн-консультация с экспертом курса</li>
+                            </ul>
+                        </div>
+                        <div class="tariff__price">
+                            <span class="tariff__price--old"> 7 990 ₽ </span>
+                            <span class="tariff__price--actual"> 4 990 ₽ </span>
+                        </div>
+                        <div class="tariff__currencies">
+                            <span class="tariff__currencies--selected"> ₽ </span>
+                            <span> $ </span>
+                        </div>
+                        <button type="button" class="btn button--medium button--call-to-action m-4">
+                            Принять участие
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-8 offset-md-2 col-lg-4 offset-lg-0 d-flex flex-column mb-4">
+                    <div class="d-flex flex-column tariff">
+                        <div class="tariff__title">«С поддержкой»</div>
+                        <img src="/images/tariff.png" alt="" class="tariff__preview">
+                        <div class="tariff__options">
+                            <ul>
+                                <li>12 пейзажей: от ретро Петербурга до сегодняшних дней</li>
+                                <li>17 уроков: теория + практика + развивающие упражнения</li>
+                                <li class="is-crossed-out">Личная часовая онлайн-консультация с экспертом курса</li>
+                                <li>
+                                    <img src="/images/dollar-sign.svg" alt="">
+                                    +1000 бонусных рублей! Можно потратить при покупке курса на следующем марафоне. Сгорают через 3 месяца
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="tariff__price">
+                            <span class="tariff__price--old"> 9 990 ₽ </span>
+                            <span class="tariff__price--actual"> 5 990 ₽ </span>
+                        </div>
+                        <div class="tariff__currencies">
+                            <span class="tariff__currencies--selected"> ₽ </span>
+                            <span> $ </span>
+                        </div>
+                        <button type="button" class="btn button--medium button--call-to-action m-4">
+                            Принять участие
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-8 offset-md-2 col-lg-4 offset-lg-0 d-flex flex-column mb-4">
+                    <div class="d-flex flex-column tariff">
+                        <div class="tariff__title">«VIP»</div>
+                        <img src="/images/tariff.png" alt="" class="tariff__preview">
+                        <div class="tariff__options">
+                            <ul>
+                                <li>12 пейзажей: от ретро Петербурга до сегодняшних дней</li>
+                                <li>17 уроков: теория + практика + развивающие упражнения</li>
+                                <li>Личная часовая онлайн-консультация с экспертом курса</li>
+                            </ul>
+                        </div>
+                        <div class="tariff__price">
+                            <span class="tariff__price--old"> 22 980 ₽ </span>
+                            <span class="tariff__price--actual"> 15 990 ₽ </span>
+                        </div>
+                        <div class="tariff__currencies">
+                            <span class="tariff__currencies--selected"> ₽ </span>
+                            <span> $ </span>
+                        </div>
+                        <button type="button" class="btn button--medium button--call-to-action m-4">
+                            Принять участие
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+    <section id="faq">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-4">
+                    <h2>Частые вопросы</h2>
+                </div>
+            </div>
+            <div class="rom">
+                <div class="accordion">
+                    <div class="accordion__item">
+                        <div class="accordion__title">Я совсем не умею рисовать. Стоит ли мне идти на курс?</div>
+                        <div class="accordion__body">
+                            Конечно стоит! Курс специально построен так что сначала идут простые картины, а потом более сложные, так что вы успеете влиться в процесс и достичь высоких результатов! Для опытных художников курс также будет полезен. Вы сможете ещё больше отработать технику, а также увеличить свою насмотренность.
+                        </div>
+                    </div>
+                    <div class="accordion__item">
+                        <div class="accordion__title">Как устроена обратная связь?</div>
+                        <div class="accordion__body">
+                            В конце урока вы выложите фотографию своей работы. У преподавателя будет возможность оставить к вашей работе текстовый, графический (пометки на рисунке), а также аудио-комментарий. В нижней части каждого урока будет блок комментариев, где можно задавать любые вопросы по обучению.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer id="contacts">
+        <a href="#">Политика приватности</a>
+        <p>По всем вопросам вы можете писать в службу поддержки:</p>
+        <a href="mailto:admin@sobakarisovaka.ru">admin@sobakarisovaka.ru</a>
+        <p>© 2025, ИП Косенко Андрей Владимирович, ОГРН 308614728400011</p>
+    </footer>
+</body>
+</html>

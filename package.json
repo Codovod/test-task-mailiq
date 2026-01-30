@@ -1,0 +1,15 @@
+{
+  "name": "test-task-mailiq.loc",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "swatch": "sass --watch ."
+  },
+  "devDependencies": {
+    "sass": "^1.80.6"
+  },
+  "dependencies": {
+    "bootstrap": "4.6",
+    "jquery": "^3.7.1"
+  }
+}

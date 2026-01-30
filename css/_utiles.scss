@@ -1,0 +1,30 @@
+@use 'helpers' as *;
+
+.button--big {
+    padding: rem(20) rem(40);
+    font-size: rem(20);
+    text-transform: uppercase;
+}
+
+.button--medium {
+    padding: rem(14) rem(30);
+    font-size: rem(16);
+    text-transform: uppercase;
+}
+
+.button--call-to-action {
+    color: var(--color-light);
+    background: linear-gradient(90deg, var(--color-orange), var(--color-accent));
+    transition: background var(--transition-duration) ease;
+    border: none;
+
+    &:hover {
+        text-decoration: none;
+        background: linear-gradient(90deg, var(--color-accent), var(--color-accent));
+    }
+}
+
+.is-crossed-out {
+    color: var(--color-gray);
+    text-decoration: line-through;
+}

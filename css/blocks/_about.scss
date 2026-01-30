@@ -1,0 +1,62 @@
+@use "../helpers" as *;
+
+.about {
+    margin-top: rem(83);
+    background-image: url('../../images/bg_head.jpg');
+    background-position: top center;
+    height: rem(700);
+}
+
+.h1__small {
+    display: block;
+    font-size: rem(82);
+}
+
+.h1__sub {
+    display: block;
+    font-size: rem(50);
+    color: var(--color-blue);
+}
+
+.about__list {
+    padding-right: rem(20);
+    color: var(--color-accent);
+    font-size: rem(24);
+    list-style-type: disc;
+
+    &--item {
+        color: var(--color-dark);
+    }
+
+    &--accent {
+        color: var(--color-blue);
+    }
+}
+
+.advantages {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: rem(30);
+}
+
+.advantage {
+    border-color: var(--color-accent-light);
+    border-width: rem(4);
+    border-style: solid;
+    background-image: url('../../images/d.png');
+    -webkit-background-size: cover;
+    background-size: cover;
+
+    &__description {
+        padding: rem(24);
+        font-size: rem(24);
+        color: var(--color-blue);
+        text-align: center;
+        line-height: 1.1;
+
+        & > span {
+            color: var(--color-dark);
+        }
+    }
+}
